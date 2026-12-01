@@ -24,7 +24,7 @@ build:
 requirements:
   host:
     - python ${{ python_min }}.*
-    - hatchling >=0.21.1
+    - hatchling >=1.27
     - hatch-vcs
     - pip
   run:
@@ -32,7 +32,7 @@ requirements:
     - appdirs
     - click >=5.1
     - filelock
-    - packaging
+    - packaging >=22
     - requests >=2
     - conda-package-streaming
 
